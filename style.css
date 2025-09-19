@@ -1,0 +1,184 @@
+
+body {
+  background-image: url("https://i.ibb.co/bPXgWSB/9-F475-C36-7-D65-4-D11-9-FFD-7-A8696-D3643-F.gif"); 
+}
+
+
+h1 {
+    /*background-color: #800020;*/
+     /* border: 5px solid navajowhite;
+    background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
+    font-weight: bold;
+    font-family:'Arial Narrow Bold', sans-serif;*/
+      width: 75em 0;
+  padding: 10px;
+  border: 5px solid navajowhite;
+  background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
+  font-family: 'Arial Narrow Bold', sans-serif;;
+  font-weight: bold;
+  text-align: center;
+
+}
+
+
+h2 {
+  width: 31.25em 0;
+  padding: 10px;
+  border: 5px solid navajowhite;
+  background-color: #68566c; 
+  font-family: 'Arial Narrow Bold', sans-serif;;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+h3 {
+  width: 75em 0;
+  padding: 10px;
+  border: 5px solid navajowhite;
+  background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
+  font-family: 'Arial Narrow Bold', sans-serif;
+  font-size: 1.5em;
+  font-weight: bold;
+  text-align: center;
+  
+  
+}
+
+.gallery__img {
+  width: 17%;
+  height: 17%;
+  object-fit: cover;
+}
+
+.topnav{
+  overflow: hidden;
+   width: 75em 0;
+  padding: 10px;
+  border: 5px solid navajowhite;
+  background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
+  font-family: 'Arial Narrow Bold', sans-serif;;
+  font-weight: bold;
+}
+
+
+.topnavstars__img{
+   width: 30%;
+   height: 17%;
+}
+
+.backbutton__img{
+  width: 11.5%;
+  height: 11.5%; 
+  
+}
+
+.aboutbanner__img{
+  
+    width: 95%;
+    height: 1%;
+  
+}
+
+
+
+p{
+  width: 75em 0;
+  padding: 10px;
+  border: 5px solid navajowhite;
+  background-color: #68566c;
+  font-family: 'Arial Narrow Bold', sans-serif;;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+.BurgandGay{
+  
+    width: 30%;
+    height: 30%;
+  
+  
+}
+
+
+
+.burgergirl2 {
+  
+  padding: 10px;
+  border: 5px  solid darkred;
+  
+}
+
+
+.buttons__img{
+  
+  width: 10%;
+  height: 10%;
+  
+}
+
+
+.accountbutton__img {
+  
+  size: 20px;
+
+  
+}
+
+
+
+
+.redKey {
+  
+  color: darkred ;
+  
+  
+}
+
+
+.blueKey {
+  
+  color: royalblue; 
+  
+}
+
+
+
+
+.greenKey {
+  
+  color: green;
+  
+}
+
+
+.abouttab{
+  
+  color: navajowhite;
+  
+}
+
+
+.prefacetab{
+  
+  color: navajowhite;
+  
+}
+
+.thomasgator{
+  
+  padding: 10px;
+  border: 5px solid darkred;
+  
+  
+  
+}
+
+
+.carte__img {
+  
+  width: 9%;
+  height:9%;
+  
+}
