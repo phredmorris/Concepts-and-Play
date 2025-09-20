@@ -1,4 +1,6 @@
 
+
+
 body {
   background-image: url("https://i.ibb.co/bPXgWSB/9-F475-C36-7-D65-4-D11-9-FFD-7-A8696-D3643-F.gif"); 
 }
@@ -19,6 +21,8 @@ h1 {
   text-align: center;
 
 }
+
+
 
 
 h2 {
@@ -93,30 +97,6 @@ p{
 }
 
 
-.BurgandGay{
-  
-    width: 30%;
-    height: 30%;
-  
-  
-}
-
-
-
-.burgergirl2 {
-  
-  padding: 10px;
-  border: 5px  solid darkred;
-  
-}
-
-
-.buttons__img{
-  
-  width: 10%;
-  height: 10%;
-  
-}
 
 
 .accountbutton__img {
@@ -129,56 +109,9 @@ p{
 
 
 
-.redKey {
-  
-  color: darkred ;
-  
-  
-}
-
-
-.blueKey {
-  
-  color: royalblue; 
-  
-}
 
 
 
 
-.greenKey {
-  
-  color: green;
-  
-}
 
 
-.abouttab{
-  
-  color: navajowhite;
-  
-}
-
-
-.prefacetab{
-  
-  color: navajowhite;
-  
-}
-
-.thomasgator{
-  
-  padding: 10px;
-  border: 5px solid darkred;
-  
-  
-  
-}
-
-
-.carte__img {
-  
-  width: 9%;
-  height:9%;
-  
-}
