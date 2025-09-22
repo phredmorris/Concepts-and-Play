@@ -1,6 +1,8 @@
 
 
-
+body {
+  background-color:  rgb(255, 183, 0);
+}
 
 h1 {
     /*background-color: #800020;*/
@@ -8,11 +10,12 @@ h1 {
     background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
     font-weight: bold;
     font-family:'Arial Narrow Bold', sans-serif;*/
-      width: 75em 0;
+  max-width: 90vw;
+  margin: 0 auto;
   padding: 10px;
   border: 5px solid navajowhite;
+  font-family: 'Arial Narrow Bold', sans-serif;
   background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
-  font-family: 'Arial Narrow Bold', sans-serif;;
   font-weight: bold;
   text-align: center;
 
@@ -22,28 +25,15 @@ h1 {
 
 
 h2 {
-  width: 31.25em 0;
-  padding: 10px;
-  border: 5px solid navajowhite;
-  background-color: #68566c; 
+  max-width: 90vw;
+    margin: 0 auto;
+    padding-top: 2%;
   font-family: 'Arial Narrow Bold', sans-serif;;
   font-weight: bold;
   text-align: center;
 }
 
 
-h3 {
-  width: 75em 0;
-  padding: 10px;
-  border: 5px solid navajowhite;
-  background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
-  font-family: 'Arial Narrow Bold', sans-serif;
-  font-size: 1.5em;
-  font-weight: bold;
-  text-align: center;
-  
-  
-}
 
 .gallery__img {
   width: 17%;
@@ -55,38 +45,39 @@ h3 {
 
 
 
-
-
-
 p{
-  width: 75em 0;
-  padding: 10px;
-  border: 5px solid navajowhite;
   font-family: 'Arial Narrow Bold', sans-serif;;
   font-weight: bold;
   text-align: center;
+  font-size: large;
+  width: 92%;
+  margin: 0 auto;
+  padding: 0.5%; /* centers the paragraph */   
+}
+
+
+
+p.otherwords {
+  padding-bottom: 1%;
 }
 
 
 
 
+a {
+  color: rgb(255, 21, 21);
+}
 
 
 
+div#prageru {
+  text-align: center;
+  margin: 0 auto;
+  padding: 2%;    
+}
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+div#bronner {
+  padding-top: 2%;
+  padding-bottom: 2%;
+}
