@@ -1,83 +1,245 @@
-
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 body {
-  background-color:  rgb(255, 183, 0);
+  font-family: 'Futura', 'Helvetica Neue', Arial, sans-serif;
+  background: #fafafa;
+  color: #111;
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Floating Bauhaus shapes */
+.shape {
+  position: absolute;
+  z-index: 0;
+  opacity: 0.85;
+  transition: transform 2s ease-in-out, background 1s ease;
+  pointer-events: none;
+}
+
+.shape.circle { width: 120px; height: 120px; background: #e60000; border-radius: 50%; }
+.shape.square { width: 100px; height: 100px; background: #0047ab; }
+.shape.triangle {
+  width: 0; height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-bottom: 120px solid #ffcc00;
+}
+.shape.diamond { width: 90px; height: 90px; background: #00aa88; transform: rotate(45deg); }
+
+/* Dividers */
+.divider {
+  height: 12px;
+  display: flex;
+  margin: 2rem 0;
+}
+.divider span { flex: 1; }
+.divider span:nth-child(1) { background: #e60000; }
+.divider span:nth-child(2) { background: #ffcc00; }
+.divider span:nth-child(3) { background: #0047ab; }
+
+/* Headers */
+h1, h2 {
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 2;
 }
 
 h1 {
-    /*background-color: #800020;*/
-     /* border: 5px solid navajowhite;
-    background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
-    font-weight: bold;
-    font-family:'Arial Narrow Bold', sans-serif;*/
-  max-width: 90vw;
-  margin: 0 auto;
-  padding: 10px;
-  border: 5px solid navajowhite;
-  font-family: 'Arial Narrow Bold', sans-serif;
-  background-image: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif");
-  font-weight: bold;
+  font-size: 3rem;
+  margin: 2rem auto;
   text-align: center;
-
+  color: #000;
+  padding: 0.75rem 1.25rem;
+  background: #ffcc00;
+  border: 6px solid #000;
+  display: inline-block;
+  transition: transform 0.3s ease;
 }
-
-
-
+h1:hover { transform: rotate(-2deg) scale(1.05); }
 
 h2 {
-  max-width: 90vw;
-    margin: 0 auto;
-    padding-top: 2%;
-  font-family: 'Arial Narrow Bold', sans-serif;;
-  font-weight: bold;
+  font-size: 2rem;
+  margin: 2rem auto 1rem;
   text-align: center;
+  background: #0047ab;
+  color: #fff;
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  border: 4px solid #000;
 }
 
-
-
-.gallery__img {
-  width: 17%;
-  height: 17%;
-  object-fit: cover;
+/* Paragraphs */
+p {
+  max-width: 800px;
+  margin: 1rem auto;
+  padding: 0 1rem;
+  font-size: 1.1rem;
+  z-index: 2;
+  position: relative;
 }
-
-
-
-
-
-p{
-  font-family: 'Arial Narrow Bold', sans-serif;;
-  font-weight: bold;
-  text-align: center;
-  font-size: large;
-  width: 92%;
-  margin: 0 auto;
-  padding: 0.5%; /* centers the paragraph */   
-}
-
-
 
 p.otherwords {
-  padding-bottom: 1%;
+  font-style: italic;
+  border-left: 6px solid #e60000;
+  padding-left: 1rem;
 }
 
-
-
-
+/* Links */
 a {
-  color: rgb(255, 21, 21);
+  color: #0047ab;
+  text-decoration: none;
+  border-bottom: 3px solid #0047ab;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+a:hover {
+  background: #e60000;
+  color: #fff;
+  border-bottom: none;
+  padding: 0.1rem 0.3rem;
 }
 
+/* Hero */
+.hero-image {
+  width: 100%;
+  height: 320px;
+  background: url("https://i.ibb.co/7Sb9bKX/B6-B11-EF0-8-DBC-4281-90-C2-9-DA787686832.gif") center/cover no-repeat;
+  margin-bottom: 3rem;
+  border-bottom: 12px solid #0047ab;
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+.hero-image:hover { transform: scale(1.05) rotate(-1deg); }
 
+/* Examples */
+.examples {
+  padding: 2rem 0;
+  z-index: 2;
+  position: relative;
+}
 
-div#prageru {
+.examples .example {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin: 3rem auto;
+  max-width: 1200px;
+  align-items: start;
+  border-top: 8px solid #000;
+  padding-top: 2rem;
+}
+
+/* Media items */
+.examples .media iframe,
+.examples .media img,
+.examples .media video {
+  width: 100%;
+  border: 8px solid #000;
+  background: #fff;
+  transition: transform 0.4s ease, filter 0.3s ease;
+}
+.examples .media iframe:hover,
+.examples .media img:hover,
+.examples .media video:hover {
+  transform: rotate(-6deg) scale(1.05);
+  filter: hue-rotate(90deg);
+  box-shadow: 12px 12px 0 #ffcc00;
+}
+
+/* Gallery for Dr. Bronner */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery img,
+.gallery video {
+  border: 6px solid #0047ab;
+  background: #ffcc00;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.gallery img:hover,
+.gallery video:hover {
+  transform: scale(1.08) rotate(4deg);
+  filter: hue-rotate(180deg);
+}
+
+/* TikTok playing effect */
+.tiktok-wrapper.playing iframe {
+  border: 6px solid #e60000;
+  filter: hue-rotate(120deg);
+  transform: scale(1.05);
+}
+
+/* Dark Pattern Button */
+.dark-pattern-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#unsubscribe-btn {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border: 4px solid #0047ab;
+  background: #ffcc00;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+#unsubscribe-btn:hover { transform: scale(1.05) rotate(-2deg); }
+#dark-pattern-msg.hidden { display: none; }
+#dark-pattern-msg {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #e60000;
+  font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+  background: #000;
+  padding: 2rem 0;
   text-align: center;
-  margin: 0 auto;
-  padding: 2%;    
+  position: relative;
+}
+.site-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 25%;
+  width: 50%;
+  height: 8px;
+  background: #ffcc00;
 }
 
-
-div#bronner {
-  padding-top: 2%;
-  padding-bottom: 2%;
+.back-button img {
+  width: 120px;
+  transition: transform 0.3s ease;
 }
+.back-button img:hover { transform: rotate(-20deg) scale(1.2); }
+
+/* Mode Toggle */
+#modeToggle {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.5rem 1rem;
+  background: #ffcc00;
+  border: 3px solid #000;
+  cursor: pointer;
+  font-weight: 700;
+  z-index: 1000;
+  transition: background 0.3s;
+}
+#modeToggle:hover { background: #e60000; color: #fff; }
